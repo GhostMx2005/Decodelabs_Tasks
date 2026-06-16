@@ -1,0 +1,1 @@
+In this internship task i have applied different formulas such as mean std in order to anaylase the data even i have published the word document in order to show case my analytical skills

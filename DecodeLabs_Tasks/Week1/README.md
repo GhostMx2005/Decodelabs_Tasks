@@ -1,0 +1,1 @@
+For Week 1 of my internship, I developed a Python script to automate dataset cleaning. The script takes a dataset as input and performs the necessary data cleaning operations, making the preprocessing workflow more efficient.
